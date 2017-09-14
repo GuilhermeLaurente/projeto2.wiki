@@ -31,5 +31,5 @@ por Torafu Architects
 
 ### Outros links
 
-- [Encaixes e uniões em madeira](http://www.maderapaloma.com/html/ensambles-de-madera.html?fref=gc&dti=245817229274491) 
+- [Encaixes e uniões em madeira](http://www.maderapaloma.com/html/ensambles-de-madera.html?fref=gc&dti=245817229274491)  
   por Instituto de Formación Profesional Virgen de la Paloma - Madrid
