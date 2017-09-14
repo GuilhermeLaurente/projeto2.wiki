@@ -3,3 +3,7 @@ esse repositório tem como objetivo documentar a produção e desenvolvimento de
 ***
 
 ## Índice
+
+[[Biblioteca de links|Biblioteca de links]]
+
+[[Documentação|Documentação]]
