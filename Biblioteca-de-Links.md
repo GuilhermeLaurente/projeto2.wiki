@@ -19,15 +19,17 @@ por Gabriele Galimberti
 
 - [Bed/closet](http://www.contemporist.com/bedcloset-combinations-for-small-bedrooms/)   
 por [Parisot](http://www.parisot.com/en/)
+
 - [Móveis inteligentes](http://www.hypeness.com.br/2011/12/moveis-inteligentes-para-casas-pequenas/?fref=gc&dti=245817229274491)   
 por [Boxetti](https://www.boxetti.com/)
+
 - [Flat-pack All-in-one](https://dornob.com/flat-pack-furniture-for-an-all-in-one-interior-design/)   
 por [Kapteinbolt](https://www.kapteinbolt.nl/)
+
 - [Dice](http://torafu.com/works/dice)   
 por Torafu Architects
 
 ### Outros links
 
 - [Encaixes e uniões em madeira](http://www.maderapaloma.com/html/ensambles-de-madera.html?fref=gc&dti=245817229274491) 
-  
-por Instituto de Formación Profesional Virgen de la Paloma - Madrid
+  por Instituto de Formación Profesional Virgen de la Paloma - Madrid
