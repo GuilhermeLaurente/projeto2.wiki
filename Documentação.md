@@ -13,5 +13,5 @@
 - repositório
 
 ### Como documentar?
-## O que é um registro?
+#### O que é um registro?
 ### Como editar o repositório?
