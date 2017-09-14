@@ -16,3 +16,5 @@ hipertexto
 ### Como documentar?
 #### O que é um registro?
 ### Como editar o repositório?
+
+[[Indice|Home ## Índice]]
