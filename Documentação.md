@@ -1,6 +1,10 @@
+### O que é documentação?
+
 ### Porque documentar?   
 - Relatório
 - Portfólio
+- Artigos acadêmicos
+- Prática e aprendizado
 
 ### Porque GitHub?
 - wiki
@@ -9,5 +13,5 @@
 - repositório
 
 ### Como documentar?
-
+## O que é um registro?
 ### Como editar o repositório?
