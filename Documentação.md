@@ -7,7 +7,8 @@
 - Prática e aprendizado
 
 ### Porque GitHub?
-- wiki
+- wiki   
+hipertexto
 - gerenciamento de projetos   
 - Html e CSS
 - repositório
