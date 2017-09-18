@@ -1,5 +1,5 @@
 ### O que é documentação?
- Pode-se considerar que a documentação envolve todos [[registros|#### O que é um registro?]] de todas etapas de um projeto, desde a concepção e o planejamento inicial até o projeto ser finalizado, podendo incluir também etapas de pós-projeto.
+ Pode-se considerar que a documentação envolve todos registros de todas as fases de um projeto, desde a concepção e o planejamento inicial até o projeto ser finalizado, podendo incluir também etapas de pós-projeto.
 
 ### Porque documentar?   
 - Correções e aprimoramentos
