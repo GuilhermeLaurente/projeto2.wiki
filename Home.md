@@ -1,8 +1,11 @@
 Olá,   
-esse repositório tem como objetivo documentar a produção e o desenvolvimento de nossa [[equipe|Equipe]] na disciplina de [[Projeto II|Projeto II]], oferecida pela [Faculdade de Arquitetura, Artes e Comunicação](http://www.faac.unesp.br/).   
+esse repositório tem como objetivo armazenar e documentar a produção e o desenvolvimento de nossa [[equipe|Equipe]] na disciplina de [[Projeto II|Projeto II]], oferecida pela [Faculdade de Arquitetura, Artes e Comunicação](http://www.faac.unesp.br/).   
 ***
 
 ## Índice
+[[Projeto II|Projeto II]]
+
+[[Personas|Personas]]
 
 [[Biblioteca de links|Biblioteca de links]]
 
