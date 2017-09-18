@@ -21,7 +21,7 @@
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/GitHub)_
 
 Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na documentação, desenvolvimento e apresentação de projetos de qualquer natureza ou finalidade. Por exemplo:
-### - Wiki 
+### Wiki 
 >Wiki é uma coleção de páginas interligadas. Cada uma delas pode ser visitada e editada por qualquer pessoa[...]   
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_   
 
@@ -29,6 +29,11 @@ Através de uma ferramenta de **hipertexto**, uma wiki é capaz de armazenar div
 Segundo Theodor Holm Nelson, o hipertexto ou hipermídia define-se pela **fusão de mídias a partir de elementos não-lineares e interativos.**
 
 - [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
-- [GitHub Pages](
-Html e CSS
+### [GitHub Pages](https://pages.github.com/)
+O GitHub Pages permite criar e hospedar um site estático utilizando o repositório do projeto.
+
+>Entende-se como sites estáticos aqueles que não necessitam de nenhum processamento server side de linguagens de programação, ou seja, puramente escritos com HTML, JavaScript e CSS, por exemplo.   
+por [Paula Grangeiro](https://blog.paulagrangeiro.com.br/)   
+
+Desta forma é possível apresentar e/ou compartilhar o projeto com 
 - Repositório
