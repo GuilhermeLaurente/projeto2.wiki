@@ -13,8 +13,13 @@
 - Prática e aprendizado
 
 ### Porque GitHub?
-- Wiki   
-  - Hipertexto
+>GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Ele permite que programadores, utilitários ou qualquer usuário cadastrado na plataforma contribuam em projetos Open Source de qualquer lugar do mundo.   
+> _por [Wikipédia](https://pt.wikipedia.org/wiki/GitHub)_
+
+Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na documentação, desenvolvimento e apresentação de projetos de qualquer natureza ou finalidade. Por exemplo:
+- Wiki 
+>Wiki é uma coleção de muitas páginas interligadas e cada uma delas pode ser visitada e editada por qualquer pessoa   
+> _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_
 - [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
 - Html e CSS
 - Repositório
