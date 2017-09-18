@@ -29,5 +29,6 @@ Através de uma ferramenta de **hipertexto**, uma wiki é capaz de armazenar div
 Segundo Theodor Holm Nelson, o hipertexto ou hipermídia define-se pela **fusão de mídias a partir de elementos não-lineares e interativos.**
 
 - [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
-- Html e CSS
+- [GitHub Pages](
+Html e CSS
 - Repositório
