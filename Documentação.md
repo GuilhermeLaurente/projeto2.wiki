@@ -1,4 +1,4 @@
-### O que é documentação?
+# O que é documentação?
  Pode-se considerar que a documentação envolve os registros de todas as fases de um projeto, desde a concepção e o planejamento inicial até a finalização do mesmo, podendo incluir também etapas de pós-projeto.
 
 >Esse tipo de documentação contém todas as informações pertinentes que são importantes para o desenvolvimento do projeto e que pode ser lida e interpretada por qualquer recursos que esteja ou que venha a entrar no projeto.   
@@ -12,7 +12,11 @@
 - Artigos acadêmicos
 - Prática e aprendizado
 
-### Porque GitHub?
+### Como documentar?
+#### O que é um registro?
+### Como editar o repositório?
+
+# Porque GitHub?
 >GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Ele permite que programadores, utilitários ou qualquer usuário cadastrado na plataforma contribuam em projetos Open Source de qualquer lugar do mundo.   
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/GitHub)_
 
@@ -21,13 +25,9 @@ Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na
 >Wiki é uma coleção de páginas interligadas. Cada uma delas pode ser visitada e editada por qualquer pessoa[...]   
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_   
 
-Através de uma ferramenta de hipertexto, uma wiki é capaz de armazenar diversos textos e imagens, além de páginas externas via link ou url, tornando o conteúdo mais dinâmico e menos "linear".   
+Através de uma ferramenta de **hipertexto**, uma wiki é capaz de armazenar diversos textos e imagens, além de páginas externas via link ou url, tornando o conteúdo mais dinâmico e menos "linear".   
 Segundo Theodor Holm Nelson, o hipertexto ou hipermídia define-se pela **fusão de mídias a partir de elementos não-lineares e interativos.**
 
 - [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
 - Html e CSS
 - Repositório
-
-### Como documentar?
-#### O que é um registro?
-### Como editar o repositório?
