@@ -21,7 +21,7 @@
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/GitHub)_
 
 Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na documentação, desenvolvimento e apresentação de projetos de qualquer natureza ou finalidade. Por exemplo:
-###- Wiki 
+### - Wiki 
 >Wiki é uma coleção de páginas interligadas. Cada uma delas pode ser visitada e editada por qualquer pessoa[...]   
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_   
 
