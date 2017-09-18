@@ -28,12 +28,14 @@ Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na
 Através de uma ferramenta de **hipertexto**, uma wiki é capaz de armazenar diversos textos e imagens, além de páginas externas via link ou url, tornando o conteúdo mais dinâmico e menos "linear".   
 Segundo Theodor Holm Nelson, o hipertexto ou hipermídia define-se pela **fusão de mídias a partir de elementos não-lineares e interativos.**
 
-- [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
+### [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)  
+Outra ferramenta disponível no GitHub é a gestão de projetos através de _cards_ e tarefas, possibilitando maior controle de prazos e processos, além de ser mais uma maneira de gerar registros para a documentação do projeto.
+ 
 ### [GitHub Pages](https://pages.github.com/)
 O GitHub Pages permite criar e hospedar um site estático utilizando o repositório do projeto.
 
 >Entende-se como sites estáticos aqueles que não necessitam de nenhum processamento server side de linguagens de programação, ou seja, puramente escritos com HTML, JavaScript e CSS, por exemplo.   
 por [Paula Grangeiro](https://blog.paulagrangeiro.com.br/)   
 
-Desta forma é possível apresentar e/ou compartilhar o projeto com 
-- Repositório
+### [Repositório](https://github.com/GuilhermeLaurente/projeto2)
+De forma geral, um repositório trata-se de uma coleção de documentos ou arquivos digitais com o objetivo de preservar e/ou compartilhar seu conteúdo.
