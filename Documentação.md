@@ -16,7 +16,7 @@
 #### O que é um registro?
 ### Como editar o repositório?
 
-# Porque GitHub?
+# Por que GitHub?
 >GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Ele permite que programadores, utilitários ou qualquer usuário cadastrado na plataforma contribuam em projetos Open Source de qualquer lugar do mundo.   
 > _por [Wikipédia](https://pt.wikipedia.org/wiki/GitHub)_
 
