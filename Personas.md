@@ -1,1 +1,1 @@
-6 personas
+5 personas
