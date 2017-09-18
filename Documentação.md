@@ -9,7 +9,7 @@
 ### Porque GitHub?
 - wiki   
 hipertexto
-- gerenciamento de projetos   
+- [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
 - Html e CSS
 - repositório
 
