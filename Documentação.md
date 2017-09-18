@@ -19,8 +19,8 @@
 Muito além disso, o GitHub dispõe de uma série de ferramentas que auxiliam na documentação, desenvolvimento e apresentação de projetos de qualquer natureza ou finalidade. Por exemplo:
 - Wiki 
 >Wiki é uma coleção de páginas interligadas. Cada uma delas pode ser visitada e editada por qualquer pessoa[...]   
-> _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_
-Através de uma ferramenta de hipertexto, uma wiki é capaz de armazenar diversos textos e imagens, além de páginas externas via link ou url, tornando o conteúdo mais dinâmico e menos "linear".
+> _por [Wikipédia](https://pt.wikipedia.org/wiki/Wikipédia:O_que_é_uma_wiki)_   
+Através de uma ferramenta de hipertexto, uma wiki é capaz de armazenar diversos textos e imagens, além de páginas externas via link ou url, tornando o conteúdo mais dinâmico e menos "linear".   
 Segundo Theodor Holm Nelson, o hipertexto ou hipermídia define-se pela fusão de mídias a partir de elementos não-lineares e interativos.
 - [Gestão de projetos](https://github.com/GuilhermeLaurente/projeto2/projects)   
 - Html e CSS
