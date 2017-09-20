@@ -17,6 +17,6 @@ esse repositório tem como objetivo armazenar e documentar a produção e o dese
 
 ## Páginas pendentes
 
-[[Joana|Joana]]
-[[Diamante do Paschoa|Diamante do Paschoa]]
-[[Kanvas|Kanvas]]
+[[Joana|Joana]]   
+[[Diamante do Paschoa|Diamante do Paschoa]]   
+[[Kanvas|Kanvas]]   
