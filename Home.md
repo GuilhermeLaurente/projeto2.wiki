@@ -10,3 +10,13 @@ esse repositório tem como objetivo armazenar e documentar a produção e o dese
 [[Biblioteca de links|Biblioteca de links]]
 
 [[Documentação|Documentação]]
+
+
+
+
+
+## Páginas pendentes
+
+[[Joana|Joana]]
+[[Diamante do Paschoa|Diamante do Paschoa]]
+[[Kanvas|Kanvas]]
