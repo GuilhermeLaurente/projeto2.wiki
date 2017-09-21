@@ -1,3 +1,3 @@
 Joana é a persona escolhida para o projeto.
 
-É uma pessoa em construção.
+![](https://raw.githubusercontent.com/GuilhermeLaurente/projeto2/master/Folio.png)
