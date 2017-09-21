@@ -7,6 +7,8 @@ esse repositório tem como objetivo armazenar e documentar a produção e o dese
 
 [[Personas|Personas]]
 
+[[Metodologia de Projeto|Metodologia de Projeto]]
+
 [[Biblioteca de links|Biblioteca de links]]
 
 [[Documentação|Documentação]]
