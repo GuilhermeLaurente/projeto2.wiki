@@ -1,4 +1,5 @@
->Persona ou buyer persona é um perfil semificcionail que representa o cliente ideal de uma empresa, criados para ajudar seu negócio a compreender melhor quem é o cliente e do que ele precisa. As personas permitem estratégias de Marketing mais acuradas.   
+#### O que é?
+>_Persona_ ou _buyer persona_ é um perfil semificcionail que representa o cliente ideal de uma empresa, criados para ajudar seu negócio a compreender melhor quem é o cliente e do que ele precisa. As personas permitem estratégias de Marketing mais acuradas.   
 por [Alan Cooper](https://www.cooper.com)
 
 #### PERSONA vs. PÚBLICO ALVO
