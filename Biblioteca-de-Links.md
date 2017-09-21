@@ -1,6 +1,6 @@
 ### Estudos sobre bambu
 
-[Building with Bamboo: Design and Technology of a Sustainable Architecture](https://books.google.com.br/books?hl=pt-BR&lr=&id=7hJBDAAAQBAJ&oi=fnd&pg=PR1&dq=Building+with+Bamboo:+Design+and+Technology+of+a+Sustainable+Architecture+...&ots=TUJkSS1btX&sig=4IYdQ7rBbSYBWy3gUh-TnyaBpt0#v=onepage&q=Building%20with%20Bamboo%3A%20Design%20and%20Technology%20of%20a%20Sustainable%20Architecture%20...&f=false)
+[Building with Bamboo: Design and Technology of a Sustainable Architecture](https://books.google.com.br/books?hl=pt-BR&lr=&id=7hJBDAAAQBAJ&oi=fnd&pg=PR1&dq=Building+with+Bamboo:+Design+and+Technology+of+a+Sustainable+Architecture+...&ots=TUJkSS1btX&sig=4IYdQ7rBbSYBWy3gUh-TnyaBpt0#v=onepage&q=Building%20with%20Bamboo%3A%20Design%20and%20Technology%20of%20a%20Sustainable%20Architecture%20...&f=false)   
 Por Gernot Minkev
 
 ### Referências de quartos de adolescentes
