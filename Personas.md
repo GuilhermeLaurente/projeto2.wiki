@@ -6,6 +6,7 @@ por [Alan Cooper](https://www.cooper.com)
 ![](https://marketingdeconteudo.com/wp-content/uploads/2016/10/persona.gif)
 
 
+#### _Personas_ propostas
 Sendo assim, foram propostas 5 possíveis _personas_ para quais os projetos seriam desenvolvidos:
 
  - Criança (3-6 anos)   
