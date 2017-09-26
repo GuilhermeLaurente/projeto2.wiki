@@ -1,5 +1,5 @@
 ***
-## Kanvas
+## Canvas
 ![](https://raw.githubusercontent.com/GuilhermeLaurente/projeto2/master/Kanvas.png)   
 ***
 ## Duplo diamante
